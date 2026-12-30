@@ -134,12 +134,12 @@ public sealed partial class JobWindow
         var lines = new List<UiNode>
         {
             Label("st.name", station.Name, width),
-            Label("st.facts", $"{Tr(CategoryName(station.Category))} | {Tr(station.Area)} | skill: {skill}", width, _styles!.Dim),
+            Label("st.facts", (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{Tr(CategoryName(station.Category))} | {Tr(station.Area)} | навык: {skill}" : $"{Tr(CategoryName(station.Category))} | {Tr(station.Area)} | skill: {skill}"), width, _styles!.Dim),
         };
         if (station.Blockers.Length > 0) lines.Add(Label("st.block", station.Blockers, width, _styles.Warn));
         if (station.Job is null) lines.Add(Label("st.nojob", "This station takes no worker job.", width, _styles.Dim));
 
-        lines.Add(Label("st.assigned", $"Assigned ({assigned.Count}/{station.MaxWorkers})", width));
+        lines.Add(Label("st.assigned", (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Назначено ({assigned.Count}/{station.MaxWorkers})" : $"Assigned ({assigned.Count}/{station.MaxWorkers})"), width));
         lines.AddRange(Sorted(assigned, station, board).Select(c => WorkerLine(c, station, board, width, assigned: true)));
         lines.Add(Label("st.available", "Available", width));
         lines.AddRange(Sorted(people.Except(assigned), station, board).Select(c => WorkerLine(c, station, board, width, assigned: false)));
@@ -162,7 +162,7 @@ public sealed partial class JobWindow
 
         var row = UiKit.Row($"jm-worker.{key}", UiKit.LineHeight);
         row.Children.Add(Label($"wskill.{key}", skill, 40, _styles!.Dim));
-        string jobs = person.Jobs.Count == 1 ? "1 total job" : $"{person.Jobs.Count} total jobs";
+        string jobs = person.Jobs.Count == 1 ? "1 total job" : (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Всего заданий: {person.Jobs.Count}" : $"{person.Jobs.Count} total jobs");
         row.Children.Add(Label($"wname.{key}", $"{person.Name}  |  {jobs}", Math.Max(60, width - 40 - 90 - 2 * UiKit.Gap)));
         string site = station.Site;
         if (assigned)

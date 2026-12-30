@@ -58,7 +58,7 @@ public sealed partial class JobWindow
     /// <summary>A refusal when a job like <paramref name="pick"/>'s is already among the ones this edit gives (it would be held twice).</summary>
     static (SimCommand? Add, string? Refused)? Twice(List<JobPick> given, JobPick pick, CharacterSnapshot receiver) =>
         given.Any(g => g.Job.Type == pick.Job.Type && JobRules.SameTarget(g.Job, pick.Job))
-            ? (null, $"{receiver.Name} already has {JobRules.Name(pick.Job.Type)}.")
+            ? (null, (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{receiver.Name}: уже назначено задание «{JobRules.Name(pick.Job.Type)}»." : $"{receiver.Name} already has {JobRules.Name(pick.Job.Type)}."))
             : null;
 
     /// <summary>The move's second step: null (wait) until the receiver holds every given job; then each giver loses what it still holds.</summary>
@@ -141,7 +141,7 @@ public sealed partial class JobWindow
         bool animals = false)
     {
         var commands = People(snapshot, ids, animals).SelectMany(plan).ToList();
-        Status = commands.Count == 0 ? "Nothing to do." : $"{done} ({commands.Count.ToString(CultureInfo.InvariantCulture)} changes).";
+        Status = commands.Count == 0 ? "Nothing to do." : (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{done} (изменений: {commands.Count.ToString(CultureInfo.InvariantCulture)})." : $"{done} ({commands.Count.ToString(CultureInfo.InvariantCulture)} changes).");
         return commands;
     }
 

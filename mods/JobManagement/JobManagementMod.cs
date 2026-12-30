@@ -14,6 +14,7 @@ public sealed class JobManagementMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var original = new OriginalFiles(context);
 
         // The window's texts in the game's language, from the installed original's kenshi_job_management catalogues.

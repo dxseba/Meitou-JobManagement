@@ -101,7 +101,7 @@ public sealed partial class JobWindow
     {
         0 => "Pick recipients: a name or a squad below (Ctrl+click: more), or jobs.",
         1 => "1 recipient picked.",
-        int n => $"{n} recipients picked.",
+        int n => (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Выбрано получателей: {n}." : $"{n} recipients picked."),
     };
 
     /// <summary>The original's squad selector under the list: a button per squad, picked ones marked; the arrows page when they do not fit.</summary>

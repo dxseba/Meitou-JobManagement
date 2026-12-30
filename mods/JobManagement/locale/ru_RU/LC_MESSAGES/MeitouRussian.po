@@ -1,0 +1,289 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Job Management window"
+msgstr "Окно управления заданиями"
+
+msgid "Manage"
+msgstr "Управлять"
+
+msgid "Manage squad jobs and stations"
+msgstr "Управление рабочими местами и станциями"
+
+msgid "That job is gone."
+msgstr "Это задание больше недоступно."
+
+msgid "Enable Job Management"
+msgstr "Включить управление заданиями"
+
+msgid "Master switch: the window, the button and the key."
+msgstr "Мастер-переключатель: окно, кнопка и ключ."
+
+msgid "Window key"
+msgstr "Клавиша окна"
+
+msgid "The window key's default binding, with optional CTRL+, ALT+ or SHIFT+ (CTRL+J, ALT+J, F9...), used while the "
+msgstr "Привязка ключа окна по умолчанию с дополнительным CTRL +, ALT+ or ШИФТ+ (CTRL+J, ALT+JF9, используется во время "
+
+msgid "Controls page has not rebound it; read at start. NONE: no default."
+msgstr "Страница управления не восстанавливает ее; прочитайте в начале. Нет: никакого дефолта."
+
+msgid "Show JM button"
+msgstr "Кнопка JM"
+
+msgid "A JM button under the time panel opens the window."
+msgstr "Кнопка JM под панелью времени открывает окно."
+
+msgid "Window size (%)"
+msgstr "Размер окна (%)"
+
+msgid "The whole window's size: text, buttons and lists (70-200). Applies the next time the window opens."
+msgstr "Размер всего окна: текст, кнопки и списки (70-200). Применяется при следующем открытии окна."
+
+msgid "Debug logging"
+msgstr "Отладочный журнал"
+
+msgid "Write each job change the window makes, and its result, to the mod log."
+msgstr "Запишите каждое изменение работы, которое делает окно, и его результат в журнал модов."
+
+msgid "Stations: Crafting"
+msgstr "Станции: Crafting"
+
+msgid "Show crafting benches in the Stations tab."
+msgstr "Показать крафтовые скамейки на вкладке Станции."
+
+msgid "Stations: Refining"
+msgstr "Станции: уточнение"
+
+msgid "Show refineries and furnaces in the Stations tab."
+msgstr "Показать нефтеперерабатывающие заводы и печи на вкладке Станции."
+
+msgid "Stations: Farming"
+msgstr "Станции: Сельское хозяйство"
+
+msgid "Show farms in the Stations tab."
+msgstr "Показать фермы на вкладке Станции."
+
+msgid "Stations: Mining"
+msgstr "Станции: Майнинг"
+
+msgid "Show mines in the Stations tab."
+msgstr "Покажи мины на вкладке \"Станции\"."
+
+msgid "Stations: Research"
+msgstr "Станции: Исследования"
+
+msgid "Show research benches in the Stations tab."
+msgstr "Показать исследовательские скамейки на вкладке Станции."
+
+msgid "Stations: Training"
+msgstr "Станции: Обучение"
+
+msgid "Show training dummies in the Stations tab."
+msgstr "Показать обучающие манекены на вкладке Станции."
+
+msgid "Stations: Storage / Hauling"
+msgstr "Станции: Хранение / Перевозка"
+
+msgid "Show storages and wells in the Stations tab."
+msgstr "Показать хранилища и колодцы на вкладке Станции."
+
+msgid "Stations: Defense"
+msgstr "Станции: Оборона"
+
+msgid "Show turrets in the Stations tab."
+msgstr "Покажи башенки на вкладке \"Станции\"."
+
+msgid "Stations: Other"
+msgstr "Станции: другие"
+
+msgid "Show other workable machines in the Stations tab."
+msgstr "Покажите другие работоспособные машины на вкладке «Станции»."
+
+msgid "That member is gone."
+msgstr "Этот член ушел."
+
+msgid "No jobs were moved."
+msgstr "Рабочие места не перемещались."
+
+msgid "Healing jobs added"
+msgstr "Исцеление рабочих мест добавлено"
+
+msgid "Healing jobs added and prioritized"
+msgstr "Исцеление рабочих мест добавлено и приоритетно"
+
+msgid "Healing priorities updated"
+msgstr "Обновленные приоритеты исцеления"
+
+msgid "No data yet: let the game run a moment."
+msgstr "Пока нет данных: дайте игре запуститься на мгновение."
+
+msgid "Invalid jobs removed"
+msgstr "Недействительные рабочие места удалены"
+
+msgid "Nothing to do."
+msgstr "Нечего делать."
+
+msgid "Scroll up"
+msgstr "Прокрутить"
+
+msgid "Scroll down"
+msgstr "Прокрутить вниз"
+
+msgid "Select one or more jobs before copying."
+msgstr "Выберите одну или несколько работ перед копированием."
+
+msgid "Copy one or more jobs before pasting."
+msgstr "Копировать одну или несколько работ перед вставкой."
+
+msgid "Select at least one recipient before pasting."
+msgstr "Выберите хотя бы одного реципиента перед вставкой."
+
+msgid "Jobs pasted."
+msgstr "Рабочие места заклеены."
+
+msgid "No jobs needed changes."
+msgstr "Рабочие места не нуждались в изменениях."
+
+msgid "Recent Job Manager Messages"
+msgstr "Сообщения менеджера по работе"
+
+msgid "The 10 most recent non-empty timestamped messages from this game session (oldest to newest)."
+msgstr "10 самых последних непустых сообщений с меткой времени из этой игровой сессии (самые старые и самые новые)."
+
+msgid "No recent messages in this session."
+msgstr "Никаких недавних сообщений на этой сессии."
+
+msgid "DROP TO REMOVE"
+msgstr "ДРОП УВИДЕТЬ"
+
+msgid "Move cancelled: choose a member that does not own any selected source job."
+msgstr "Переезд отменен: выберите участника, который не имеет какой-либо выбранной работы источника."
+
+msgid "Select at least one recipient first."
+msgstr "Сначала выберите хотя бы одного получателя."
+
+msgid "Pick recipients: a name or a squad below (Ctrl+click: more), or jobs."
+msgstr "Выберите получателей: имя или отряд ниже ()Ctrl+clickбольше, или рабочих мест."
+
+msgid "1 recipient picked."
+msgstr "Выбран 1 получатель."
+
+msgid "No active squad is available."
+msgstr "Активного состава нет."
+
+msgid "CURRENT SQUAD"
+msgstr "КРАСНЫЙ КВАД"
+
+msgid "Add Medic/Robotics"
+msgstr "Добавить лекарства / Робототехника"
+
+msgid "Prioritize Healing"
+msgstr "Приоритетность исцеления"
+
+msgid "Remove Invalid Jobs"
+msgstr "Удалить недействительные рабочие места"
+
+msgid " (animal)"
+msgstr " (животное)"
+
+msgid "Move here"
+msgstr "Двигайся сюда"
+
+msgid "Copy here"
+msgstr "Копировать здесь"
+
+msgid "Jobs: ON"
+msgstr "Рабочие места: ON"
+
+msgid "Jobs: OFF"
+msgstr "Рабочие места: Off"
+
+msgid "Clear Queue"
+msgstr "Четкая очередь"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "Up"
+msgstr "Вверх"
+
+msgid "Down"
+msgstr "Вниз"
+
+msgid "Reset Default"
+msgstr "Обновление Default"
+
+msgid "No stations in the shown groups."
+msgstr "Никаких станций в показанных группах."
+
+msgid "Click a station to see its workers."
+msgstr "Нажмите на станцию, чтобы увидеть ее сотрудников."
+
+msgid "This station takes no worker job."
+msgstr "Эта станция не требует никакой работы."
+
+msgid "Available"
+msgstr "Доступный"
+
+msgid "1 total job"
+msgstr "1 Общая работа"
+
+msgid "Remove"
+msgstr "Убрать"
+
+msgid "Assign"
+msgstr "Назначать"
+
+msgid "Storage / Hauling"
+msgstr "Хранение/вывоз"
+
+msgid "Other / Unclassified"
+msgstr "Прочие/Неклассифицированные"
+
+msgid "Still applying the last change..."
+msgstr "Применяя последние изменения..."
+
+msgid "The game did not take the change; nothing more was done."
+msgstr "Игра не претерпела изменений, больше ничего не было сделано."
+
+msgid "Job Management"
+msgstr "Управление работой"
+
+msgid "Squad Jobs"
+msgstr "Отряд рабочих мест"
+
+msgid "Stations"
+msgstr "Станции"
+
+msgid "Messages"
+msgstr "Сообщения"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "POWER OFF"
+msgstr "Отказ от власти"
+
+msgid "NO POWER"
+msgstr "Никакой власти"
+
+msgid "LOW POWER"
+msgstr "Низкая сила"
+
+msgid "NO WATER"
+msgstr "Без воды"
+
+msgid "Copied jobs: {count}. Select recipients, then press Ctrl+V."
+msgstr "Скопировано заданий: {count}. Выберите получателей и нажмите Ctrl+V."
+
+msgid "Removed permanent jobs: {count}."
+msgstr "Удалено постоянных заданий: {count}."
+
+msgid "Skipped duplicate bundles: {count}."
+msgstr "Пропущено повторяющихся наборов: {count}."

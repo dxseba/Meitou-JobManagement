@@ -133,8 +133,8 @@ public sealed partial class JobWindow
             return row;
         }
 
-        string picked = _picks.Count == 1 ? $"Picked {JobRules.Name(_picks[0].Job.Type)}" : $"Picked {_picks.Count} jobs";
-        row.Children.Add(Label("pick", $"{picked}: Move here, Copy here or drag", Math.Max(40, rest - 110 - UiKit.Gap), _styles!.Dim));
+        string picked = _picks.Count == 1 ? (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Выбрано: {JobRules.Name(_picks[0].Job.Type)}" : $"Picked {JobRules.Name(_picks[0].Job.Type)}") : (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Выбрано заданий: {_picks.Count}" : $"Picked {_picks.Count} jobs");
+        row.Children.Add(Label("pick", (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{picked}: перенесите сюда, скопируйте или перетащите" : $"{picked}: Move here, Copy here or drag"), Math.Max(40, rest - 110 - UiKit.Gap), _styles!.Dim));
         row.Children.Add(Button("removepicked", "Remove Job(s)", 110, RemovePicked));
         return row;
     }
@@ -175,7 +175,7 @@ public sealed partial class JobWindow
         var id = member.Id;
         var row = UiKit.Row($"jm-member.{Key(id)}", UiKit.LineHeight, pickable: true);
         string animal = JobRules.IsAnimal(member) ? " (animal)" : "";
-        string text = $"{member.Name}{animal} - {member.Jobs.Count} jobs";
+        string text = (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{member.Name}{animal} — заданий: {member.Jobs.Count}" : $"{member.Name}{animal} - {member.Jobs.Count} jobs");
         _clicks[$"portrait.{Key(id)}"] = () => ClickMember(id);
         row.Children.Add(UiKit.Portrait($"jm-portrait.{Key(id)}", id, _clickAction, $"portrait.{Key(id)}"));
         row.Children.Add(Button($"name.{Key(id)}", text, 300 - UiKit.LineHeight - UiKit.Gap, () => ClickMember(id),
@@ -210,7 +210,7 @@ public sealed partial class JobWindow
             return;
         }
 
-        row.Children.Add(Label($"clearask.{Key(id)}", $"Remove all {member.Jobs.Count} permanent jobs from {member.Name}?", 330, _styles!.Warn));
+        row.Children.Add(Label($"clearask.{Key(id)}", (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Удалить все постоянные задания ({member.Jobs.Count}) у персонажа {member.Name}?" : $"Remove all {member.Jobs.Count} permanent jobs from {member.Name}?"), 330, _styles!.Warn));
         row.Children.Add(Button($"clearyes.{Key(id)}", "Yes", 44, () => ConfirmClear(id)));
         row.Children.Add(Button($"clearno.{Key(id)}", "No", 44, () => _confirmClear = null));
     }

@@ -155,7 +155,7 @@ public static class JobPlanner
 
         var job = from.Jobs[units[unit].Start];
         if (Refusal(job, to) is { } refused) return (null, refused);
-        return Give(job, to.Id, tick) is { } add ? (add, null) : (null, $"{JobRules.Name(job.Type)} cannot be given again.");
+        return Give(job, to.Id, tick) is { } add ? (add, null) : (null, (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Нельзя повторно назначить задание «{JobRules.Name(job.Type)}»." : $"{JobRules.Name(job.Type)} cannot be given again."));
     }
 
     /// <summary>Whether <paramref name="jobs"/> has a job like <paramref name="job"/> (its type on its target): a give arrived.</summary>
@@ -164,9 +164,9 @@ public static class JobPlanner
     /// <summary>Why <paramref name="to"/> would not take <paramref name="job"/>, or null.</summary>
     static string? Refusal(PermaJob job, CharacterSnapshot to)
     {
-        if (JobRules.Refuses(to.Jobs, job)) return $"{to.Name} already has {JobRules.Name(job.Type)}.";
-        if (JobRules.IsAnimal(to) && !JobRules.AnimalTakes(job.Type)) return $"{to.Name} is an animal.";
-        if (job.Character == to.Id) return $"{to.Name} cannot follow itself.";
+        if (JobRules.Refuses(to.Jobs, job)) return (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{to.Name}: уже назначено задание «{JobRules.Name(job.Type)}»." : $"{to.Name} already has {JobRules.Name(job.Type)}.");
+        if (JobRules.IsAnimal(to) && !JobRules.AnimalTakes(job.Type)) return (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{to.Name} — животное." : $"{to.Name} is an animal.");
+        if (job.Character == to.Id) return (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{to.Name} не может следовать за собой." : $"{to.Name} cannot follow itself.");
         return null;
     }
 
